@@ -1,5 +1,5 @@
-s = "malayalam"
-if s == s[::-1]:
+x = input("enter a string: ")
+if x == x[::-1]:
     print("The string is a palindrome.")
 else:
     print("The string is not a palindrome.")
